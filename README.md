@@ -16,13 +16,6 @@ Kaggle competition: skku-esw-4024-recommender-system (metric: NDCG@20)
 
 ## Files
 - `RS_final_experiments.ipynb`: final notebook, cells F0 to F8 (run in order)
-- `f1_implicit_feedback.csv/png`: rating weighting comparison
-- `f2a_recency.csv`, `f2b_transition_blend.csv/png`: recency and transition experiments
-- `f3_lightgcn.csv`, `f3_lightgcn_curve.png`: LightGCN
-- `f4_sasrec_experiments.csv`, `f4_sasrec.png`: SASRec
-- `f5_ensemble.csv`, `f7_*.csv`: ensemble and depth/width experiments
-- `results_summary.csv`: summary of all results
-- `submission_final2.csv`: final submission file
 
 ## How to run
 Run on Kaggle (GPU) with the competition data attached at
